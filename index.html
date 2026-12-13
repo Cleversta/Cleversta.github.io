@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>KeepMemo — Birthday Reminders, Memories & Notes for the People You Love</title>
+<meta name="description" content="KeepMemo is a free, private Android app to remember the people you love: birthday reminders, memories, photos, gift ideas and notes, kept on your phone. No ads, no account." />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#F8F3EC" />
+<link rel="canonical" href="https://cleversta.github.io/" />
+
+<!-- Google takes a site's name and icon from this page (the home page of
+     cleversta.github.io), so both say KeepMemo here. -->
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/icon-48.png" />
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/icon-96.png" />
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="KeepMemo" />
+<meta property="og:title" content="KeepMemo — Hold on to the people and moments you love" />
+<meta property="og:description" content="Birthday reminders, memories, gift ideas and notes for the people you love. Free, no ads, stays on your phone." />
+<meta property="og:url" content="https://cleversta.github.io/" />
+<meta property="og:image" content="https://cleversta.github.io/assets/og-image.jpg" />
+<meta property="og:image:width" content="1024" />
+<meta property="og:image:height" content="500" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://cleversta.github.io/assets/og-image.jpg" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "KeepMemo",
+  "alternateName": ["KeepMemo app", "KeepMemo: Notes & Memories"],
+  "url": "https://cleversta.github.io/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "KeepMemo: Notes & Memories",
+  "operatingSystem": "Android 7.0+",
+  "applicationCategory": "LifestyleApplication",
+  "description": "A private app to remember the people you love: birthday reminders, memories, photos, gift ideas and notes, kept on your phone.",
+  "image": "https://cleversta.github.io/assets/icon-512.png",
+  "url": "https://cleversta.github.io/keepmemo-web/",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.cleversta.keepmemo",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+
+<style>
+  :root {
+    --paper: #f8f3ec; --card: #fffdf9; --ink: #2f2a24; --ink2: #5e5446;
+    --ink3: #8a7d6b; --accent: #b07a5b; --accent-deep: #8f5c43;
+    --accent-faint: #faefe7; --sage-faint: #edf0e8; --border: #e8dfd3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; color: var(--ink);
+    font-family: 'Nunito Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    background:
+      radial-gradient(ellipse at 0% 0%, var(--accent-faint) 0, transparent 30rem),
+      radial-gradient(ellipse at 100% 40%, var(--sage-faint) 0, transparent 32rem),
+      var(--paper);
+    display: flex; flex-direction: column; align-items: center;
+  }
+  main {
+    width: min(960px, 100% - 40px); flex: 1;
+    display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px;
+    align-items: center; padding: 64px 0 40px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 20px; }
+  .brand img { width: 44px; height: 44px; border-radius: 12px; }
+  h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600;
+    font-size: clamp(38px, 6vw, 60px); line-height: 1.05; margin: 28px 0 16px;
+  }
+  h1 em { color: var(--accent-deep); }
+  p.lead { font-size: 18px; line-height: 1.6; color: var(--ink2); margin: 0 0 22px; }
+  ul.points { list-style: none; padding: 0; margin: 0 0 30px; display: grid; gap: 10px; }
+  ul.points li { font-size: 16px; color: var(--ink2); }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; padding: 14px 22px;
+    border-radius: 999px; font-weight: 800; text-decoration: none; font-size: 16px;
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn.primary { background: var(--accent); color: #fff; box-shadow: 0 10px 24px rgb(143 92 67 / 28%); }
+  .btn.ghost { background: var(--card); color: var(--ink); border: 1px solid var(--border); }
+  .phone {
+    justify-self: center; width: min(300px, 80vw); border-radius: 34px;
+    border: 8px solid #2f2a24; overflow: hidden; background: #2f2a24;
+    box-shadow: 0 30px 60px rgb(70 53 38 / 22%); transform: rotate(2deg);
+    animation: float 6s ease-in-out infinite;
+  }
+  .phone img { display: block; width: 100%; height: auto; }
+  @keyframes float { 50% { transform: rotate(2deg) translateY(-10px); } }
+  footer { padding: 24px 20px 32px; color: var(--ink3); font-size: 14px; text-align: center; }
+  footer a { color: var(--ink2); }
+  @media (max-width: 760px) {
+    main { grid-template-columns: 1fr; padding-top: 36px; gap: 36px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .phone { animation: none; } }
+</style>
+</head>
+<body>
+<main>
+  <section>
+    <div class="brand"><img src="/assets/icon-96.png" alt="KeepMemo app icon" width="44" height="44" />KeepMemo</div>
+    <h1>Remember the people <em>you love</em>.</h1>
+    <p class="lead">KeepMemo is a free, private Android app for birthday reminders, memories and notes about the people who matter, kept on your phone.</p>
+    <ul class="points">
+      <li>🎂 Never miss a birthday: bring them in from your contacts in one tap</li>
+      <li>📷 Keep photos, voice notes and little moments for each person</li>
+      <li>🎁 Save gift ideas, sizes and favourite things</li>
+      <li>🌿 No ads, no account, nothing uploaded unless you choose</li>
+    </ul>
+    <div class="actions">
+      <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.cleversta.keepmemo&amp;referrer=utm_source%3Dcleversta_home">Get it free on Google Play</a>
+      <a class="btn ghost" href="/keepmemo-web/">See everything KeepMemo does →</a>
+    </div>
+  </section>
+  <div class="phone"><img src="/assets/home.jpg" alt="KeepMemo home screen showing upcoming birthdays and memories" width="300" height="667" /></div>
+</main>
+<footer>
+  <a href="/keepmemo-web/">KeepMemo website</a> ·
+  <a href="/keepmemo-web/privacy.html">Privacy</a> ·
+  <a href="/about_me/">About the developer</a>
+</footer>
+</body>
+</html>
