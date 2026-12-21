@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marason, Flutter developer</title>
+<meta name="description" content="I build and fix Flutter apps and get them onto Google Play. Three live apps, one with 10K+ downloads.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--sun:#f0b83f;--ink:#1d1a15;--soft:#5b5449;--deep:#23455c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(48px,7vw,96px) max(5vw,20px,calc((100vw - 1160px)/2))}
+h1,h2,h3,p,ul,dl,dd{margin:0}
+h1{font-size:clamp(38px,5.4vw,60px);line-height:1.04;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.08;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h3{font-size:22px;line-height:1.25;font-weight:700}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+
+.top{background:var(--sun);padding-top:24px;padding-bottom:0;overflow:hidden}
+nav{display:flex;justify-content:space-between;align-items:center;font-weight:700}
+nav a{padding:10px 0}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:5vw;align-items:center;padding-top:40px}
+.hero p{font-size:19px;max-width:31em;margin:22px 0 30px}
+.act{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;padding-bottom:48px}
+.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;padding:15px 26px;border-radius:12px}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-self:end;margin-bottom:-60px}
+.shots img{border-radius:16px;box-shadow:0 14px 34px #4a320055}
+.shots img:nth-child(2){margin-top:-34px;margin-bottom:34px}
+
+.keep{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:36px 6vw;align-items:start}
+.keep p{margin-top:18px;color:var(--soft)}
+.keep .link{display:inline-block;margin-top:22px;font-weight:700}
+dl{display:grid;gap:0}
+dl div{padding:18px 0;border-top:1px solid #ded8cc}
+dl div:last-child{border-bottom:1px solid #ded8cc}
+dt{font-weight:700;font-size:18px}
+dd{color:var(--soft)}
+
+.more{background:var(--deep);color:#fff}
+.apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 6vw;margin-top:40px}
+.app{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:26px;align-items:center}
+.app img{border-radius:16px}
+.app b{display:block;font-size:44px;line-height:1;font-weight:800;color:var(--sun);margin-bottom:4px}
+.app p{margin:10px 0 14px;color:#dbe6ec}
+.app a{font-weight:700}
+
+.jobs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 5vw;margin-top:36px}
+.jobs p{color:var(--soft);margin-top:8px}
+.how{background:#f6f1e6}
+.how ol{margin:32px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 5vw}
+.how li{border-top:4px solid var(--ink);padding-top:16px}
+.how li span{display:block;color:var(--soft);margin-top:6px}
+
+.end{background:var(--sun)}
+.end p{font-size:19px;max-width:34em;margin:18px 0 28px}
+.mail{font-size:clamp(20px,3.4vw,34px);font-weight:800;overflow-wrap:anywhere}
+@media(max-width:860px){
+ .hero,.keep,.apps{grid-template-columns:minmax(0,1fr)}
+ .hero{padding-top:28px}.act{padding-bottom:20px}
+ .shots{gap:10px;margin-top:34px;margin-bottom:-30px}.shots img{border-radius:10px}
+ .jobs,.how ol{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:480px){.app{grid-template-columns:minmax(0,120px) minmax(0,1fr);gap:18px}.app b{font-size:34px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band top">
+  <nav><span>Marason</span><a href="#contact">Contact</a></nav>
+  <div class="hero">
+    <div>
+      <h1>I build Flutter apps and get them onto Google Play.</h1>
+      <p>I have three live Android apps, and one of them has more than 10,000 downloads. I can build yours, or fix the one you already have.</p>
+      <div class="act"><a class="btn" href="#contact">Tell me about your app</a><a href="#work">See my work</a></div>
+    </div>
+    <div class="shots">
+      <img src="img/keepmemo-1.jpg" width="720" height="1280" alt="KeepMemo home screen with a birthday reminder">
+      <img src="img/keepmemo-2.jpg" width="720" height="1280" alt="KeepMemo profile with notes about a friend">
+      <img src="img/keepmemo-3.jpg" width="720" height="1280" alt="KeepMemo photo memory page">
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band keep" id="work">
+  <div>
+    <h2>KeepMemo: birthdays and memories</h2>
+    <p>A private app that helps you remember the people you care about: their birthdays, what they like, and the moments you shared.</p>
+    <p>I did all of it: the idea, design, code, server, website and store page. It is on Google Play, and I have kept improving it from user feedback.</p>
+    <a class="link" href="https://play.google.com/store/apps/details?id=com.cleversta.keepmemo">KeepMemo on Google Play</a>
+  </div>
+  <dl>
+    <div><dt>Private chat</dt><dd>End-to-end encrypted messages, photos, video and groups</dd></div>
+    <div><dt>Reminders that arrive</dt><dd>Local and push notifications with custom sounds</dd></div>
+    <div><dt>Safe backup</dt><dd>Encrypted on the phone, then saved to the user's own Google Drive</dd></div>
+    <div><dt>Works offline</dt><dd>Memories are stored on the phone and open without internet</dd></div>
+    <div><dt>Payments and widgets</dt><dd>Google Play purchases and Android home screen widgets</dd></div>
+    <div><dt>Tested</dt><dd>About 400 automated tests run before a release</dd></div>
+  </dl>
+</section>
+
+<section class="band more">
+  <h2>Two more apps people can install today</h2>
+  <div class="apps">
+    <article class="app">
+      <img src="img/hlabu.jpg" width="560" height="973" alt="A hymn in the Mara Hlabu app">
+      <div><b>10K+</b>downloads on Google Play
+        <h3 style="margin-top:14px">Mara Hlabu</h3>
+        <p>A hymn book for the Mara Christian community. Search, favourites and dark mode, with no internet needed.</p>
+        <a href="https://play.google.com/store/apps/details?id=com.marahlabu.marahlaapp">Google Play</a></div>
+    </article>
+    <article class="app">
+      <img src="img/marapedia.jpg" width="560" height="972" alt="Marapedia home screen">
+      <div><b>4</b>languages, on phone and web
+        <h3 style="margin-top:14px">Marapedia</h3>
+        <p>An encyclopedia of Mara history and culture that its community can write together. Flutter app, Next.js website, one shared database.</p>
+        <a href="https://play.google.com/store/apps/details?id=app.marason.marapedia">Google Play</a> &nbsp; <a href="https://www.marapedia.org/">marapedia.org</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="band">
+  <h2>What I can do for you</h2>
+  <div class="jobs">
+    <div><h3>Fix your app</h3><p>Crashes, slow screens, broken notifications, or code another developer left behind.</p></div>
+    <div><h3>Add a feature</h3><p>Chat, reminders, sign-in, payments, backup or home screen widgets.</p></div>
+    <div><h3>Launch on Google Play</h3><p>Signed build, store page, screenshots and the forms Google asks for.</p></div>
+  </div>
+  <p style="margin-top:36px;color:var(--soft)">I work with Flutter, Dart, Firebase, Supabase, Next.js and TypeScript.</p>
+</section>
+
+<section class="band how">
+  <h2>How we would work</h2>
+  <ol>
+    <li><h3>You tell me the problem</h3><span>A few lines and a screenshot are enough.</span></li>
+    <li><h3>I reply with a plan</h3><span>What I will do, the price and the date, before any work starts.</span></li>
+    <li><h3>You test it on your phone</h3><span>You get a working version to try, and we fix what is not right.</span></li>
+  </ol>
+</section>
+</main>
+
+<footer class="band end" id="contact">
+  <h2>Have an app to build or fix?</h2>
+  <p>Send me what it should do, or what is going wrong. If I am not the right person for it, I will tell you.</p>
+  <a class="mail" href="mailto:cleverstar02@gmail.com?subject=App%20project">cleverstar02@gmail.com</a>
+</footer>
+</body>
+</html>
